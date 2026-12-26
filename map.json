@@ -1,0 +1,18 @@
+{
+  "mirrorMode": "rotate",
+  "kingOfTheHillPosition": [
+    0,
+    2,
+    0
+  ],
+  "globalMapVariables": {
+    "birdsSfxVolume": 0.004999999888241291,
+    "floorDeathHeight": -6.5,
+    "windSfxBoostHeight": 17,
+    "windSfxBoostVolume": 0.002,
+    "windSfxVolume": 0.0035,
+    "waterSfxVolume": 0.08,
+    "waterSfxHeight": -0.5
+  },
+  "randomMapVariableSets": []
+}
