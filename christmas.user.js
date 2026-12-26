@@ -2,7 +2,6 @@
 // @name         Narrow.One Christmas Arch
 // @namespace    https://github.com/nccnccncc/n1-christmas-map
 // @version      1.0.3
-// @description  Christmas Arch for matches with coordinator during the 72-hour event.
 // @match        https://narrow.one/*
 // @match        https://*.narrow.one/*
 // @run-at       document-start
